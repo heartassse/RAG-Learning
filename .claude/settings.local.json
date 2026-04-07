@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from main import split_into_chunks; split_into_chunks\\('doc.md'\\)\")"
+    ]
+  }
+}
